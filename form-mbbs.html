@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MBBS Abroad Consulting — Leverage Edu</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1628;--navy2:#0f2044;--gold:#c9a84c;--gold-light:#e8d5a3;--gold-dim:rgba(201,168,76,0.15);--white:#fff;--off-white:#f8f7f4;--border:#e4e0d8;--muted:#8b8b8b;--ink:#1a1a1a;--red:#c0392b;--green:#1a7a4a;--radius:10px}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--off-white);color:var(--ink);min-height:100vh}
+.page{display:grid;grid-template-columns:1.1fr 1fr;min-height:100vh}
+.left{background:var(--navy);padding:52px 56px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.left::before{content:'';position:absolute;inset:0;background-image:repeating-linear-gradient(-45deg,transparent,transparent 60px,rgba(201,168,76,0.03) 60px,rgba(201,168,76,0.03) 61px);pointer-events:none}
+.left::after{content:'';position:absolute;bottom:-120px;right:-120px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(201,168,76,0.08);pointer-events:none}
+.logo{display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.logo-mark{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,var(--gold),#a8832a);display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(201,168,76,0.3)}
+.logo-text{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:#fff;letter-spacing:0.02em}
+.left-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:40px 0;position:relative;z-index:1}
+.left-tag{display:inline-flex;align-items:center;gap:8px;background:var(--gold-dim);border:1px solid rgba(201,168,76,0.25);color:var(--gold-light);padding:6px 14px;border-radius:20px;font-size:0.7rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:24px;width:fit-content}
+.left-tag::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+.left-headline{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3vw,3rem);font-weight:700;color:#fff;line-height:1.08;letter-spacing:-0.01em;margin-bottom:20px}
+.left-headline em{font-style:italic;color:var(--gold)}
+.left-sub{font-size:0.88rem;color:rgba(255,255,255,0.6);line-height:1.75;max-width:360px;margin-bottom:28px;font-weight:300}
+.mbbs-countries{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:28px}
+.mc-item{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:10px 12px}
+.mc-flag{font-size:1.2rem}
+.mc-name{font-size:0.78rem;font-weight:500;color:rgba(255,255,255,0.8)}
+.mc-sub{font-size:0.65rem;color:rgba(255,255,255,0.4)}
+.benefit-list{list-style:none;margin-bottom:24px}
+.benefit-list li{display:flex;align-items:flex-start;gap:10px;font-size:0.82rem;color:rgba(255,255,255,0.75);margin-bottom:10px;line-height:1.5}
+.benefit-list li::before{content:'✦';color:var(--gold);font-size:0.65rem;margin-top:3px;flex-shrink:0}
+.price-wrap{margin-bottom:24px}
+.price-tag{display:inline-flex;flex-direction:column;background:rgba(201,168,76,0.1);border:1px solid rgba(201,168,76,0.25);border-radius:8px;padding:12px 16px}
+.price-label{font-size:0.62rem;color:rgba(255,255,255,0.5);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:4px}
+.price-amount{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--gold);line-height:1}
+.stats-row{display:flex;gap:0;padding-top:24px;border-top:1px solid rgba(255,255,255,0.1)}
+.stat{flex:1}.stat+.stat{border-left:1px solid rgba(255,255,255,0.1);padding-left:18px}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--gold);line-height:1}
+.stat-label{font-size:0.63rem;color:rgba(255,255,255,0.45);margin-top:4px;font-weight:500;letter-spacing:0.04em}
+.right{background:#fff;padding:52px 56px;display:flex;flex-direction:column;justify-content:center;overflow-y:auto}
+.form-header{margin-bottom:22px}
+.form-eyebrow{font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:0.14em;color:var(--gold);margin-bottom:8px}
+.form-title{font-family:'Cormorant Garamond',serif;font-size:1.9rem;font-weight:700;line-height:1.1;margin-bottom:5px}
+.form-sub{font-size:0.82rem;color:var(--muted)}
+.steps{display:flex;align-items:center;margin-bottom:22px}
+.s-item{display:flex;align-items:center;gap:7px;font-size:0.72rem;font-weight:600;color:var(--muted);white-space:nowrap}
+.s-item.active{color:var(--navy)}.s-item.done{color:var(--green)}
+.s-dot{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.7rem;font-weight:700;flex-shrink:0;background:#f0ede8;color:var(--muted);transition:all 0.3s}
+.s-item.active .s-dot{background:var(--navy);color:#fff}.s-item.done .s-dot{background:var(--green);color:#fff}
+.s-line{flex:1;height:1px;background:var(--border);margin:0 8px;transition:background 0.3s}.s-line.done{background:var(--green)}
+.form-step{display:none}.form-step.active{display:block;animation:fadeIn 0.3s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.field{margin-bottom:13px}
+.field label{display:block;font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--navy);margin-bottom:6px}
+.field label .req{color:var(--red);margin-left:2px}
+input[type=text],input[type=email],input[type=tel],select{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:0.88rem;color:var(--ink);background:var(--off-white);transition:all 0.2s;appearance:none;-webkit-appearance:none}
+input:focus,select:focus{outline:none;border-color:var(--navy);background:#fff;box-shadow:0 0 0 3px rgba(10,22,40,0.06)}
+.ferr{font-size:0.7rem;color:var(--red);margin-top:4px;display:none}.ferr.show{display:block}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.three-col{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+.radio-opt{display:flex;align-items:center;gap:10px;padding:9px 13px;border:1.5px solid var(--border);border-radius:var(--radius);cursor:pointer;transition:all 0.2s;background:var(--off-white);user-select:none}
+.radio-opt:hover{border-color:var(--navy);background:#fff}
+.radio-opt.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+.r-icon{width:15px;height:15px;border-radius:50%;border:2px solid var(--border);flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:all 0.2s}
+.radio-opt.sel .r-icon{border-color:#fff;background:#fff}
+.radio-opt.sel .r-icon::after{content:'';width:5px;height:5px;border-radius:50%;background:var(--navy)}
+.r-text{font-size:0.83rem;font-weight:500}.r-sub{font-size:0.69rem;opacity:0.65;margin-top:1px}
+.country-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.c-pill{padding:9px 6px;border:1.5px solid var(--border);border-radius:8px;text-align:center;cursor:pointer;font-size:0.76rem;font-weight:500;transition:all 0.2s;background:var(--off-white);user-select:none}
+.c-pill:hover{border-color:var(--navy);background:#fff}
+.c-pill.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+.c-pill .fl{display:block;font-size:1rem;margin-bottom:2px}
+.urgency-wrap{background:linear-gradient(135deg,var(--navy),var(--navy2));border-radius:12px;padding:16px;margin-bottom:13px}
+.u-title{font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--gold-light);margin-bottom:10px;display:flex;align-items:center;gap:6px}
+.u-title::before{content:'⚡'}
+input[type=range]{width:100%;height:4px;background:rgba(255,255,255,0.2);border-radius:2px;appearance:none;-webkit-appearance:none;border:none;padding:0;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--gold);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.3);cursor:pointer;transition:transform 0.15s}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.15)}
+.slider-labs{display:flex;justify-content:space-between;margin-top:6px}
+.slider-labs span{font-size:0.6rem;color:rgba(255,255,255,0.4);font-weight:500}
+.u-result{display:flex;justify-content:center;margin-top:9px}
+.u-badge{padding:5px 14px;border-radius:20px;font-size:0.75rem;font-weight:600;transition:all 0.3s}
+.cal-card{border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:13px}
+.cal-head{display:flex;align-items:center;justify-content:space-between;padding:11px 15px;background:var(--navy);color:#fff}
+.cal-title{font-weight:600;font-family:'Cormorant Garamond',serif;font-size:0.95rem}
+.cal-btn{background:rgba(255,255,255,0.12);border:none;color:#fff;width:26px;height:26px;border-radius:5px;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;transition:background 0.2s}
+.cal-btn:hover{background:rgba(255,255,255,0.22)}
+.cal-dow{display:grid;grid-template-columns:repeat(7,1fr);padding:7px 10px 3px;background:#fafaf8}
+.cal-dow span{text-align:center;font-size:0.59rem;font-weight:700;text-transform:uppercase;color:var(--muted);letter-spacing:0.06em}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:4px 10px 9px;background:#fafaf8}
+.cal-day{aspect-ratio:1;display:flex;align-items:center;justify-content:center;border-radius:5px;font-size:0.77rem;font-weight:500;cursor:pointer;transition:all 0.15s;position:relative}
+.cal-day:hover:not(.dis):not(.emp){background:#f0ede8;color:var(--navy)}
+.cal-day.today{font-weight:700;color:var(--navy)}.cal-day.sel{background:var(--navy)!important;color:#fff!important;font-weight:700}
+.cal-day.dis{color:#ccc;cursor:default}.cal-day.emp{cursor:default}
+.cal-day.avail::after{content:'';position:absolute;bottom:2px;left:50%;transform:translateX(-50%);width:3px;height:3px;border-radius:50%;background:var(--gold)}
+.t-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.t-slot{padding:7px 3px;border:1.5px solid var(--border);border-radius:6px;text-align:center;font-size:0.7rem;font-weight:600;cursor:pointer;transition:all 0.2s;background:var(--off-white)}
+.t-slot:hover:not(.taken){border-color:var(--navy);background:#fff;color:var(--navy)}
+.t-slot.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
+.t-slot.taken{color:#ccc;cursor:default;background:#f5f5f5;text-decoration:line-through}
+.cf-card{background:var(--off-white);border:1.5px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:16px}
+.cf-row{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1px solid var(--border);font-size:0.81rem}
+.cf-row:last-child{border-bottom:none}
+.cf-key{color:var(--muted);font-size:0.66rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em}
+.cf-val{font-weight:600;text-align:right;max-width:58%}
+.score-hot{color:#c0392b;font-weight:700}.score-warm{color:#d97706;font-weight:700}.score-cold{color:var(--muted)}
+.btn-primary{width:100%;padding:13px 22px;background:var(--navy);color:#fff;border:none;border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:0.9rem;font-weight:600;cursor:pointer;transition:all 0.2s;display:flex;align-items:center;justify-content:center;gap:8px}
+.btn-primary:hover{background:var(--navy2);transform:translateY(-1px);box-shadow:0 8px 24px rgba(10,22,40,0.2)}
+.btn-primary:disabled{opacity:0.6;cursor:default;transform:none;box-shadow:none}
+.btn-ghost{padding:12px 20px;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);font-family:'Inter',sans-serif;font-size:0.87rem;font-weight:600;cursor:pointer;transition:all 0.2s;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--navy)}
+.btn-row{display:flex;gap:10px;margin-top:16px}.btn-row .btn-primary{flex:1}
+.success{display:none;text-align:center;padding:16px 0;animation:fadeIn 0.4s ease}.success.show{display:block}
+.s-icon{width:62px;height:62px;border-radius:50%;background:linear-gradient(135deg,#1a7a4a,#22c55e);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;font-size:1.7rem;box-shadow:0 12px 32px rgba(26,122,74,0.25)}
+.s-title{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;margin-bottom:7px}
+.s-sub{color:var(--muted);font-size:0.83rem;line-height:1.7;margin-bottom:22px}
+.s-card{background:var(--off-white);border:1.5px solid var(--border);border-radius:var(--radius);padding:16px;text-align:left;margin-bottom:13px}
+.s-row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid var(--border);font-size:0.81rem}
+.s-row:last-child{border-bottom:none}
+.gcal-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:11px 18px;background:#fff;border:1.5px solid var(--border);border-radius:var(--radius);cursor:pointer;font-family:'Inter',sans-serif;font-size:0.85rem;font-weight:600;transition:all 0.2s;text-decoration:none;color:var(--ink);margin-bottom:8px}
+.gcal-btn:hover{border-color:#4285f4;box-shadow:0 4px 12px rgba(66,133,244,0.12)}
+.gcal-icon{width:20px;height:20px;border-radius:4px;flex-shrink:0;background:conic-gradient(#4285f4 0deg 90deg,#34a853 90deg 180deg,#fbbc05 180deg 270deg,#ea4335 270deg 360deg)}
+.spinner{width:15px;height:15px;border:2px solid rgba(255,255,255,0.3);border-top-color:#fff;border-radius:50%;animation:spin 0.7s linear infinite;display:inline-block}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:880px){.page{grid-template-columns:1fr}.left,.right{padding:32px 24px}.two-col,.three-col{grid-template-columns:1fr}.t-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:480px){.left{display:none}.t-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="left">
+  <div class="logo">
+    <div class="logo-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    <span class="logo-text">Leverage Edu</span>
+  </div>
+  <div class="left-body">
+    <div class="left-tag">MBBS Abroad Consulting</div>
+    <h1 class="left-headline">Become a doctor.<br>Study MBBS<br><em>abroad.</em></h1>
+    <p class="left-sub">Get expert guidance on pursuing your MBBS from top medical universities abroad — at a fraction of the cost of private colleges in India.</p>
+    <div class="mbbs-countries">
+      <div class="mc-item"><span class="mc-flag">🇷🇺</span><div><div class="mc-name">Russia</div><div class="mc-sub">Top medical universities</div></div></div>
+      <div class="mc-item"><span class="mc-flag">🇬🇪</span><div><div class="mc-name">Georgia</div><div class="mc-sub">MCI recognised</div></div></div>
+      <div class="mc-item"><span class="mc-flag">🇮🇹</span><div><div class="mc-name">Italy</div><div class="mc-sub">English medium available</div></div></div>
+      <div class="mc-item"><span class="mc-flag">🇰🇿</span><div><div class="mc-name">Kazakhstan</div><div class="mc-sub">Affordable fees</div></div></div>
+      <div class="mc-item"><span class="mc-flag">🇵🇭</span><div><div class="mc-name">Philippines</div><div class="mc-sub">English medium</div></div></div>
+      <div class="mc-item"><span class="mc-flag">🇧🇩</span><div><div class="mc-name">Bangladesh</div><div class="mc-sub">Close proximity</div></div></div>
+    </div>
+    <ul class="benefit-list">
+      <li>Profile assessment and country recommendation</li>
+      <li>University shortlisting and application support</li>
+      <li>Document preparation and SOP writing</li>
+      <li>Visa application end-to-end support</li>
+      <li>Pre-departure orientation</li>
+    </ul>
+    <div class="price-wrap">
+      <div class="price-tag"><span class="price-label">Package starting at</span><span class="price-amount">₹2,00,000</span></div>
+    </div>
+    <div class="stats-row">
+      <div class="stat"><div class="stat-num">300+</div><div class="stat-label">MBBS students placed</div></div>
+      <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Countries covered</div></div>
+      <div class="stat"><div class="stat-num">Free</div><div class="stat-label">First consultation</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="right">
+  <div id="mainForm">
+    <div class="form-header">
+      <div class="form-eyebrow">Free Profile Assessment</div>
+      <div class="form-title">Book MBBS Consultation</div>
+      <div class="form-sub">Free 30-min session · Expert MBBS counsellor · No obligation</div>
+    </div>
+    <div class="steps">
+      <div class="s-item active" id="si1"><div class="s-dot" id="sd1">1</div><span>Your Profile</span></div>
+      <div class="s-line" id="sl1"></div>
+      <div class="s-item" id="si2"><div class="s-dot" id="sd2">2</div><span>Pick Slot</span></div>
+      <div class="s-line" id="sl2"></div>
+      <div class="s-item" id="si3"><div class="s-dot" id="sd3">3</div><span>Confirm</span></div>
+    </div>
+
+    <div class="form-step active" id="step1">
+      <div class="two-col">
+        <div class="field"><label>First Name <span class="req">*</span></label><input type="text" id="firstName" placeholder="Priya"><div class="ferr" id="err-fn">Required</div></div>
+        <div class="field"><label>Last Name</label><input type="text" id="lastName" placeholder="Sharma"></div>
+      </div>
+      <div class="field"><label>Email <span class="req">*</span></label><input type="email" id="email" placeholder="priya@email.com"><div class="ferr" id="err-em">Valid email required</div></div>
+      <div class="field"><label>WhatsApp Number <span class="req">*</span></label><input type="tel" id="phone" placeholder="+91 98765 43210"><div class="ferr" id="err-ph">Required</div></div>
+
+      <div class="field">
+        <label>Preferred Country for MBBS <span class="req">*</span></label>
+        <div class="country-grid">
+          <div class="c-pill" data-val="Russia" onclick="this.classList.toggle('sel')"><span class="fl">🇷🇺</span>Russia</div>
+          <div class="c-pill" data-val="Georgia" onclick="this.classList.toggle('sel')"><span class="fl">🇬🇪</span>Georgia</div>
+          <div class="c-pill" data-val="Italy" onclick="this.classList.toggle('sel')"><span class="fl">🇮🇹</span>Italy</div>
+          <div class="c-pill" data-val="Kazakhstan" onclick="this.classList.toggle('sel')"><span class="fl">🇰🇿</span>Kazakhstan</div>
+          <div class="c-pill" data-val="Philippines" onclick="this.classList.toggle('sel')"><span class="fl">🇵🇭</span>Philippines</div>
+          <div class="c-pill" data-val="Bangladesh" onclick="this.classList.toggle('sel')"><span class="fl">🇧🇩</span>Bangladesh</div>
+          <div class="c-pill" data-val="Kyrgyzstan" onclick="this.classList.toggle('sel')"><span class="fl">🇰🇬</span>Kyrgyzstan</div>
+          <div class="c-pill" data-val="Nepal" onclick="this.classList.toggle('sel')"><span class="fl">🇳🇵</span>Nepal</div>
+          <div class="c-pill" data-val="Not decided" onclick="this.classList.toggle('sel')"><span class="fl">🌍</span>Not decided</div>
+        </div>
+        <div class="ferr" id="err-country">Please select at least one country</div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label>Current Study Status <span class="req">*</span></label>
+          <select id="studyStatus"><option value="">Select status</option><option>Class 12 (pursuing)</option><option>Class 12 (completed)</option><option>Dropper / Repeater</option><option>Graduate (other degree)</option></select>
+          <div class="ferr" id="err-status">Required</div>
+        </div>
+        <div class="field">
+          <label>PCB Percentage (if completed)</label>
+          <input type="text" id="percentage" placeholder="e.g. 68%">
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Budget for Package</label>
+        <select id="budget"><option value="">Select budget</option><option>2–3 Lakhs</option><option>3–5 Lakhs</option><option>5–8 Lakhs</option><option>8L+</option></select>
+      </div>
+
+      <div class="field">
+        <label>Target Intake <span class="req">*</span></label>
+        <div class="three-col">
+          <div class="radio-opt intake-opt" data-val="May 2026" onclick="pickR('intake-opt',this)"><div class="r-icon"></div><div class="r-text">May 2026 🔥</div></div>
+          <div class="radio-opt intake-opt" data-val="September 2026" onclick="pickR('intake-opt',this)"><div class="r-icon"></div><div class="r-text">Sep 2026</div></div>
+          <div class="radio-opt intake-opt" data-val="January 2027" onclick="pickR('intake-opt',this)"><div class="r-icon"></div><div class="r-text">Jan 2027</div></div>
+        </div>
+        <div class="ferr" id="err-intake">Please select intake</div>
+      </div>
+
+      <div class="urgency-wrap">
+        <div class="u-title">How soon are you ready to start?</div>
+        <input type="range" id="urgSlider" min="1" max="5" value="3" oninput="updateUrgency(this.value)">
+        <div class="slider-labs"><span>Just exploring</span><span>1–2 months</span><span>Ready now</span></div>
+        <div class="u-result"><div class="u-badge" id="uBadge">⏳ Within 1–2 Months</div></div>
+      </div>
+
+      <div class="field">
+        <label>Are you ready to start this week? <span class="req">*</span></label>
+        <div style="display:flex;flex-direction:column;gap:7px">
+          <div class="radio-opt pay-opt" data-val="Yes, ready to pay this week" onclick="pickR('pay-opt',this)"><div class="r-icon"></div><div><div class="r-text">✅ Yes — ready to start this week</div><div class="r-sub">I can pay the consulting fee and begin immediately</div></div></div>
+          <div class="radio-opt pay-opt" data-val="Need to discuss with parents" onclick="pickR('pay-opt',this)"><div class="r-icon"></div><div><div class="r-text">👨‍👩‍👦 Need to discuss with parents</div><div class="r-sub">Decision within a few days</div></div></div>
+          <div class="radio-opt pay-opt" data-val="Still researching" onclick="pickR('pay-opt',this)"><div class="r-icon"></div><div><div class="r-text">🔍 Still researching my options</div></div></div>
+        </div>
+        <div class="ferr" id="err-pay">Please select one</div>
+      </div>
+
+      <div class="field">
+        <label>Who makes the final decision?</label>
+        <div class="two-col">
+          <div class="radio-opt dec-opt" data-val="I decide myself" onclick="pickR('dec-opt',this)"><div class="r-icon"></div><div class="r-text">👤 I decide myself</div></div>
+          <div class="radio-opt dec-opt" data-val="Joint with parents" onclick="pickR('dec-opt',this)"><div class="r-icon"></div><div class="r-text">👨‍👩‍👦 Joint with parents</div></div>
+        </div>
+      </div>
+
+      <button class="btn-primary" onclick="goStep(2)">Continue — Book a Slot →</button>
+    </div>
+
+    <div class="form-step" id="step2">
+      <div class="field"><label>Select a Date <span class="req">*</span></label>
+        <div class="cal-card">
+          <div class="cal-head"><button class="cal-btn" onclick="changeMonth(-1)">‹</button><span class="cal-title" id="calTitle"></span><button class="cal-btn" onclick="changeMonth(1)">›</button></div>
+          <div class="cal-dow"><span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span></div>
+          <div class="cal-grid" id="calGrid"></div>
+        </div>
+      </div>
+      <div id="slotSec" style="display:none">
+        <div class="field"><label>Available Times (IST) <span class="req">*</span></label><div class="t-grid" id="timeGrid"></div><div class="ferr" id="err-sl">Please select a time slot</div></div>
+      </div>
+      <div class="btn-row"><button class="btn-ghost" onclick="goStep(1)">← Back</button><button class="btn-primary" onclick="goStep(3)">Review →</button></div>
+    </div>
+
+    <div class="form-step" id="step3">
+      <div class="cf-card">
+        <div class="cf-row"><span class="cf-key">Name</span><span class="cf-val" id="cf-name">—</span></div>
+        <div class="cf-row"><span class="cf-key">Email</span><span class="cf-val" id="cf-email">—</span></div>
+        <div class="cf-row"><span class="cf-key">WhatsApp</span><span class="cf-val" id="cf-phone">—</span></div>
+        <div class="cf-row"><span class="cf-key">MBBS Countries</span><span class="cf-val" id="cf-countries">—</span></div>
+        <div class="cf-row"><span class="cf-key">Study Status</span><span class="cf-val" id="cf-status">—</span></div>
+        <div class="cf-row"><span class="cf-key">PCB %</span><span class="cf-val" id="cf-pct">—</span></div>
+        <div class="cf-row"><span class="cf-key">Intake</span><span class="cf-val" id="cf-intake">—</span></div>
+        <div class="cf-row"><span class="cf-key">Readiness</span><span class="cf-val" id="cf-pay">—</span></div>
+        <div class="cf-row"><span class="cf-key">Lead Score</span><span class="cf-val" id="cf-score">—</span></div>
+        <div class="cf-row"><span class="cf-key">Session</span><span class="cf-val" id="cf-date">—</span></div>
+        <div class="cf-row"><span class="cf-key">Time</span><span class="cf-val" id="cf-time">—</span></div>
+      </div>
+      <div class="btn-row"><button class="btn-ghost" onclick="goStep(2)">← Back</button><button class="btn-primary" id="confirmBtn" onclick="confirmBooking()">✓ Confirm Booking</button></div>
+    </div>
+  </div>
+
+  <div class="success" id="successScreen">
+    <div class="s-icon">🎉</div>
+    <div class="s-title">Session Confirmed!</div>
+    <p class="s-sub">Your free MBBS consulting session with Leverage Edu is booked.<br>Our expert will guide you to the best medical university for your profile.</p>
+    <div class="s-card">
+      <div class="s-row"><span style="color:var(--muted);font-size:0.66rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em">Session</span><span style="font-weight:700" id="s-datetime">—</span></div>
+      <div class="s-row"><span style="color:var(--muted);font-size:0.66rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em">Duration</span><span style="font-weight:600">30 minutes</span></div>
+      <div class="s-row"><span style="color:var(--muted);font-size:0.66rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em">Format</span><span style="font-weight:600">Google Meet (link sent to email)</span></div>
+    </div>
+    <a id="gcalLink" href="#" target="_blank" class="gcal-btn"><div class="gcal-icon"></div>Add to Google Calendar</a>
+    <p style="font-size:0.72rem;color:var(--muted);margin-top:10px">Confirmation sent to <strong id="s-email">your email</strong></p>
+  </div>
+</div>
+</div>
+
+<script>
+const APPS_SCRIPT_URL='YOUR_APPS_SCRIPT_URL_HERE';
+const URGENCY={1:{label:'🔍 Just Exploring',score:'COLD'},2:{label:'📅 In 3–6 Months',score:'WARM'},3:{label:'⏳ Within 1–2 Months',score:'WARM'},4:{label:'🚀 In 2–4 Weeks',score:'HOT'},5:{label:'🔥 Ready NOW',score:'HOT'}};
+function updateUrgency(v){const u=URGENCY[v],b=document.getElementById('uBadge');b.textContent=u.label;b.style.cssText=u.score==='HOT'?'background:rgba(201,168,76,0.35);color:#ffd166;padding:5px 14px;border-radius:20px;font-size:0.75rem;font-weight:700':u.score==='WARM'?'background:rgba(201,168,76,0.18);color:#e8d5a3;padding:5px 14px;border-radius:20px;font-size:0.75rem;font-weight:600':'background:rgba(255,255,255,0.08);color:rgba(255,255,255,0.45);padding:5px 14px;border-radius:20px;font-size:0.75rem;font-weight:500';}
+function pickR(cls,el){document.querySelectorAll('.'+cls).forEach(x=>x.classList.remove('sel'));el.classList.add('sel');}
+function getR(cls){const e=document.querySelector('.'+cls+'.sel');return e?e.dataset.val:'';}
+function getCp(){return[...document.querySelectorAll('.c-pill.sel')].map(e=>e.dataset.val).join(', ');}
+const today=new Date();let cY=today.getFullYear(),cM=today.getMonth(),selDate=null,selSlot=null;
+const SLOTS=['10:00 AM','10:30 AM','11:00 AM','11:30 AM','12:00 PM','12:30 PM','01:00 PM','01:30 PM','02:00 PM','02:30 PM','03:00 PM','03:30 PM','04:00 PM','04:30 PM','05:00 PM','05:30 PM','06:00 PM','06:30 PM','07:00 PM','07:30 PM','08:00 PM','08:30 PM','09:00 PM','09:30 PM','10:00 PM'];
+const TAKEN=[3,9,17];
+const MONTHS=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function buildCal(){document.getElementById('calTitle').textContent=MONTHS[cM]+' '+cY;const g=document.getElementById('calGrid');g.innerHTML='';const fd=new Date(cY,cM,1).getDay(),dm=new Date(cY,cM+1,0).getDate();for(let i=0;i<fd;i++){const e=document.createElement('div');e.className='cal-day emp';g.appendChild(e);}for(let d=1;d<=dm;d++){const dt=new Date(cY,cM,d),past=dt<new Date(today.getFullYear(),today.getMonth(),today.getDate()),isTdy=d===today.getDate()&&cM===today.getMonth()&&cY===today.getFullYear(),isSel=selDate&&selDate.getDate()===d&&selDate.getMonth()===cM&&selDate.getFullYear()===cY;const e=document.createElement('div');e.className='cal-day';e.textContent=d;if(past){e.classList.add('dis');}else{e.classList.add('avail');if(isTdy)e.classList.add('today');if(isSel)e.classList.add('sel');e.addEventListener('click',()=>{selDate=new Date(cY,cM,d);selSlot=null;buildCal();buildSlots();document.getElementById('slotSec').style.display='block';});}g.appendChild(e);}}
+function buildSlots(){const g=document.getElementById('timeGrid');g.innerHTML='';SLOTS.forEach((s,i)=>{const e=document.createElement('div');e.className='t-slot'+(TAKEN.includes(i)?' taken':'');e.textContent=s;if(!TAKEN.includes(i)){e.addEventListener('click',()=>{document.querySelectorAll('.t-slot').forEach(x=>x.classList.remove('sel'));e.classList.add('sel');selSlot=s;});}g.appendChild(e);});}
+function changeMonth(d){cM+=d;if(cM>11){cM=0;cY++;}if(cM<0){cM=11;cY--;}buildCal();}
+function gv(id){const e=document.getElementById(id);return e?e.value.trim():'';}
+function tg(id,s){const e=document.getElementById(id);if(e)e.classList.toggle('show',s);}
+function goStep(n){if(n===2&&!v1())return;if(n===2)saveStep1();if(n===3&&!v2())return;if(n===3)fillCf();for(let i=1;i<=3;i++){document.getElementById('step'+i).classList.toggle('active',i===n);const si=document.getElementById('si'+i),sd=document.getElementById('sd'+i);si.classList.remove('active','done');if(i===n)si.classList.add('active');if(i<n){si.classList.add('done');sd.textContent='✓';}else sd.textContent=i;if(i<3)document.getElementById('sl'+i).classList.toggle('done',i<n);}window.scrollTo({top:0,behavior:'smooth'});}
+function v1(){const fn=gv('firstName'),em=gv('email'),ph=gv('phone'),st=gv('studyStatus'),intake=getR('intake-opt'),pay=getR('pay-opt'),co=getCp();tg('err-fn',!fn);tg('err-em',!/\S+@\S+\.\S+/.test(em));tg('err-ph',!ph);tg('err-status',!st);tg('err-intake',!intake);tg('err-pay',!pay);tg('err-country',!co);return fn&&/\S+@\S+\.\S+/.test(em)&&ph&&st&&intake&&pay&&co;}
+function v2(){const ok=!!(selDate&&selSlot);tg('err-sl',!ok);return ok;}
+function fillCf(){const fn=gv('firstName'),ln=gv('lastName'),urgVal=document.getElementById('urgSlider').value,urgData=URGENCY[urgVal],pay=getR('pay-opt');const ds=selDate.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});let score='COLD';if(urgData.score==='HOT'&&pay==='Yes, ready to pay this week')score='HOT';else if(urgData.score==='HOT'||urgData.score==='WARM')score='WARM';document.getElementById('cf-name').textContent=`${fn} ${ln}`.trim();document.getElementById('cf-email').textContent=gv('email');document.getElementById('cf-phone').textContent=gv('phone');document.getElementById('cf-countries').textContent=getCp()||'—';document.getElementById('cf-status').textContent=gv('studyStatus')||'—';document.getElementById('cf-pct').textContent=gv('percentage')||'—';document.getElementById('cf-intake').textContent=getR('intake-opt')||'—';document.getElementById('cf-pay').textContent=pay||'—';document.getElementById('cf-date').textContent=ds;document.getElementById('cf-time').textContent=selSlot+' IST';const sc=document.getElementById('cf-score');sc.textContent=score==='HOT'?'🔥 HOT — Close This Week':score==='WARM'?'🌤 WARM — Follow Up Today':'❄️ COLD — Nurture';sc.className='cf-val '+(score==='HOT'?'score-hot':score==='WARM'?'score-warm':'score-cold');window._score=score;window._urg=URGENCY[urgVal];}
+async function saveStep1(){const urgVal=document.getElementById('urgSlider').value,urgData=URGENCY[urgVal];const payload={timestamp:new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}),firstName:gv('firstName'),lastName:gv('lastName'),email:gv('email'),phone:gv('phone'),mbbsCountries:getCp(),studyStatus:gv('studyStatus'),percentage:gv('percentage'),budget:gv('budget'),intake:getR('intake-opt'),urgencyScore:urgData.score,urgencyLabel:urgData.label,paymentReady:getR('pay-opt'),decisionMaker:getR('dec-opt'),sessionDate:'Not yet selected',sessionTime:'Not yet selected',source:'MBBS Campaign',status:'Partial — Step 1',formType:'MBBS'};try{await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});}catch(e){console.warn(e);}}
+function buildGCal(name,email,date,time){const[tp,mer]=time.split(' ');let[hh,mm]=tp.split(':').map(Number);if(mer==='PM'&&hh!==12)hh+=12;if(mer==='AM'&&hh===12)hh=0;const start=new Date(date.getFullYear(),date.getMonth(),date.getDate(),hh,mm),end=new Date(start.getTime()+30*60000),fmt=d=>d.toISOString().replace(/[-:]/g,'').split('.')[0]+'Z';const p=new URLSearchParams({action:'TEMPLATE',text:'MBBS Abroad Consulting — Leverage Edu',dates:`${fmt(start)}/${fmt(end)}`,details:`Hi ${name},\n\nYour free MBBS consulting session is confirmed.\nLink sent to ${email}.\n\n— Team Leverage Edu`,location:'Google Meet'});return`https://calendar.google.com/calendar/render?${p.toString()}`;}
+async function confirmBooking(){const btn=document.getElementById('confirmBtn');btn.innerHTML='<span class="spinner"></span> Confirming...';btn.disabled=true;const fn=gv('firstName'),ln=gv('lastName'),em=gv('email'),urgVal=document.getElementById('urgSlider').value,urgData=URGENCY[urgVal];const ds=selDate.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});const payload={timestamp:new Date().toLocaleString('en-IN',{timeZone:'Asia/Kolkata'}),firstName:fn,lastName:ln,email:em,phone:gv('phone'),mbbsCountries:getCp(),studyStatus:gv('studyStatus'),percentage:gv('percentage'),budget:gv('budget'),intake:getR('intake-opt'),urgencyScore:urgData.score,urgencyLabel:urgData.label,paymentReady:getR('pay-opt'),decisionMaker:getR('dec-opt'),sessionDate:ds,sessionTime:selSlot+' IST',source:'MBBS Campaign',status:window._score==='HOT'?'HOT Lead':'New Lead',formType:'MBBS'};try{await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});}catch(e){console.warn(e);}document.getElementById('gcalLink').href=buildGCal(`${fn} ${ln}`.trim(),em,selDate,selSlot);document.getElementById('s-datetime').textContent=`${ds} at ${selSlot} IST`;document.getElementById('s-email').textContent=em;document.getElementById('mainForm').style.display='none';document.getElementById('successScreen').classList.add('show');}
+buildCal();updateUrgency(3);
+</script>
+</body>
+</html>
